@@ -1,0 +1,227 @@
+- summary: |
+      Успешный вход с email и паролем
+  status: not run
+
+- summary: |
+      Неуспешный вход с неверным паролем
+  status: not run
+
+- summary: |
+      Успешная регистрация по никнейму, email и паролю
+  status: not run
+
+- summary: |
+      Неуспешная регистрация с паролем из 7 символов
+  status: not run
+
+- summary: |
+      Неуспешная регистрация с несовпадающими паролями
+  status: not run
+
+- summary: |
+      Неуспешная регистрация с никнеймом из 2 символов
+  status: not run
+
+- summary: |
+      Успешное создание игры с другим пользователем
+  status: not run
+
+- summary: |
+      Успешное создание игры с другом
+  status: not run
+
+- summary: |
+      Успешное создание игры с ботом
+  status: not run
+
+- summary: |
+      Успешная проверка правильного решения
+  status: not run
+
+- summary: |
+      Успешная регистрация через GitHub
+  status: not run
+
+- summary: |
+      Успешный вход через GitHub
+  status: not run
+
+- summary: |
+      Успешная регистрация через Discord
+  status: not run
+
+- summary: |
+      Успешный вход через Discord
+  status: not run
+
+- summary: |
+      Успешный показ вводимого пароля
+  status: not run
+
+- summary: |
+      Успешный переход к восстановлению пароля
+  status: not run
+
+- summary: |
+      Успешный переход к политике конфиденциальности
+  status: not run
+
+- summary: |
+      Успешный переход со входа на регистрацию
+  status: not run
+
+- summary: |
+      Успешный переход с регистрации на вход
+  status: not run
+
+- summary: |
+      Успешное присоединение к игре по ссылке
+  status: not run
+
+- summary: |
+      Успешный выбор уровня сложности
+  status: not run
+
+- summary: |
+      Успешная установка ограничения по времени
+  status: not run
+
+- summary: |
+      Успешный выбор задачи по названию
+  status: not run
+
+- summary: |
+      Успешный выбор задачи по тегу
+  status: not run
+
+- summary: |
+      Успешное создание игры со случайной задачей
+  status: not run
+
+- summary: |
+      Успешная победа игрока, решившего задачу первым
+  status: not run
+
+- summary: |
+      Успешное отображение кода и тестов соперника
+  status: not run
+
+- summary: |
+      Успешная смена языка во время решения
+  status: not run
+
+- summary: |
+      Успешное отображение задачи на четырех языках
+  status: not run
+
+- summary: |
+      Успешное наблюдение за игрой
+  status: not run
+
+- summary: |
+      Успешная отправка сообщения в чат
+  status: not run
+
+- summary: |
+      Успешный просмотр записи игры
+  status: not run
+
+- summary: |
+      Успешное начисление очков за игру
+  status: not run
+
+- summary: |
+      Успешное отображение рейтинга за неделю
+  status: not run
+
+- summary: |
+      Успешное отображение рейтинга за месяц
+  status: not run
+
+- summary: |
+      Успешное отображение рейтинга за все время
+  status: not run
+
+- summary: |
+      Успешное создание игры новым пользователем без подсказок
+  status: not run
+
+- summary: |
+      Успешная загрузка страницы не дольше 3 секунд
+  status: not run
+
+- summary: |
+      Успешный переход без перезагрузки страницы
+  status: not run
+
+- summary: |
+      Успешная передача данных по HTTPS
+  status: not run
+
+- summary: |
+      Неуспешное открытие настроек профиля без авторизации
+  status: not run
+
+- summary: |
+      Успешное отображение сайта на мобильном устройстве
+  status: not run
+
+- summary: |
+      Успешная работа сайта в популярных браузерах
+  status: not run
+
+- summary: |
+      Успешная работа стенда при 1000 пользователях
+  status: not run
+
+- summary: |
+      Неуспешная регистрация с занятым email
+  status: not run
+
+- summary: |
+      Неуспешная регистрация с занятым никнеймом
+  status: not run
+
+- summary: |
+      Неуспешная регистрация с некорректным email
+  status: not run
+
+- summary: |
+      Успешное скрытие пароля по умолчанию
+  status: not run
+
+- summary: |
+      Успешное обновление кода и тестов у соперника без перезагрузки
+  status: not run
+
+- summary: |
+      Успешное появление сообщения без перезагрузки
+  status: not run
+
+- summary: |
+      Неуспешная отправка сообщения без авторизации
+  status: not run
+
+- summary: |
+      Неуспешное изменение кода наблюдателем
+  status: not run
+
+- summary: |
+      Неуспешная проверка кода с синтаксической ошибкой
+  status: not run
+
+- summary: |
+      Неуспешная проверка решения с бесконечным циклом
+  status: not run
+
+- summary: |
+      Успешный возврат в игру после обрыва связи
+  status: not run
+
+- summary: |
+      Успешное завершение игры по истечении времени
+  status: not run
+
+- summary: |
+      Успешное сохранение результата и очков
+  status: not run
