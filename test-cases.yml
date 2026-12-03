@@ -10,7 +10,7 @@
   steps:
     - Ввести email
     - Ввести пароль
-    - Нажать кнопку «Sign In»
+    - Нажать кнопку "Sign In"
   expected-result: |
     Пользователь вошел в систему и попал на главную страницу
 
@@ -25,7 +25,7 @@
   steps:
     - Ввести email
     - Ввести неверный пароль
-    - Нажать кнопку «Sign In»
+    - Нажать кнопку "Sign In"
   expected-result: |
     Вход не выполнен, отображается сообщение об ошибке
 
@@ -42,9 +42,9 @@
   steps:
     - Ввести никнейм
     - Ввести email
-    - Ввести пароль в поле «Password»
-    - Повторить пароль в поле «Confirm password»
-    - Нажать кнопку «Sign Up»
+    - Ввести пароль в поле "Password"
+    - Повторить пароль в поле "Confirm password"
+    - Нажать кнопку "Sign Up"
   expected-result: |
     Учетная запись создана, ошибки не отображаются
 
@@ -62,7 +62,7 @@
     - Ввести никнейм
     - Ввести email
     - Ввести пароль в оба поля
-    - Нажать кнопку «Sign Up»
+    - Нажать кнопку "Sign Up"
   expected-result: |
     Учетная запись не создана, отображается сообщение об ошибке пароля
 
@@ -81,8 +81,8 @@
     - Ввести никнейм
     - Ввести email
     - Ввести пароль
-    - Ввести другое значение в поле «Confirm password»
-    - Нажать кнопку «Sign Up»
+    - Ввести другое значение в поле "Confirm password"
+    - Нажать кнопку "Sign Up"
   expected-result: |
     Учетная запись не создана, отображается сообщение о несовпадении паролей
 
@@ -100,7 +100,7 @@
     - Ввести никнейм
     - Ввести email
     - Ввести пароль в оба поля
-    - Нажать кнопку «Sign Up»
+    - Нажать кнопку "Sign Up"
   expected-result: |
     Учетная запись не создана, отображается сообщение об ошибке никнейма
 
@@ -113,9 +113,9 @@
   test-data: |
     Тип игры = With other users
   steps:
-    - Нажать «Create a game»
-    - Выбрать тип игры «With other users»
-    - Нажать «Create Battle»
+    - Нажать "Create a game"
+    - Выбрать тип игры "With other users"
+    - Нажать "Create Battle"
   expected-result: |
     Создана игра, ожидающая соперника
 
@@ -128,9 +128,9 @@
   test-data: |
     Тип игры = With a friend
   steps:
-    - Нажать «Create a game»
-    - Выбрать тип игры «With a friend»
-    - Нажать «Create Battle»
+    - Нажать "Create a game"
+    - Выбрать тип игры "With a friend"
+    - Нажать "Create Battle"
   expected-result: |
     Создана игра, доступная другу
 
@@ -143,9 +143,9 @@
   test-data: |
     Тип игры = With a bot
   steps:
-    - Нажать «Create a game»
-    - Выбрать тип игры «With a bot»
-    - Нажать «Create Battle»
+    - Нажать "Create a game"
+    - Выбрать тип игры "With a bot"
+    - Нажать "Create Battle"
   expected-result: |
     Открылась игра с ботом
 
@@ -173,7 +173,7 @@
   test-data: |
     Тестовая учетная запись GitHub
   steps:
-    - Нажать «Sign up with Github»
+    - Нажать "Sign up with Github"
     - Подтвердить доступ
   expected-result: |
     Пользователь зарегистрирован и авторизован
@@ -187,7 +187,7 @@
   test-data: |
     Тестовая учетная запись GitHub
   steps:
-    - Нажать «Sign in with Github»
+    - Нажать "Sign in with Github"
     - Подтвердить доступ
   expected-result: |
     Пользователь авторизован
@@ -201,7 +201,7 @@
   test-data: |
     Тестовая учетная запись Discord
   steps:
-    - Нажать «Sign up with Discord»
+    - Нажать "Sign up with Discord"
     - Подтвердить доступ
   expected-result: |
     Пользователь зарегистрирован и авторизован
@@ -215,7 +215,7 @@
   test-data: |
     Тестовая учетная запись Discord
   steps:
-    - Нажать «Sign in with Discord»
+    - Нажать "Sign in with Discord"
     - Подтвердить доступ
   expected-result: |
     Пользователь авторизован
@@ -244,7 +244,7 @@
   test-data: |
     Email тестовой учетной записи
   steps:
-    - Нажать «Forgot your password?»
+    - Нажать "Forgot your password?"
     - Ввести email
     - Отправить форму
   expected-result: |
@@ -259,7 +259,7 @@
   test-data: |
     Не требуются
   steps:
-    - Нажать «Privacy Policy»
+    - Нажать "Privacy Policy"
   expected-result: |
     Открывается страница политики конфиденциальности
 
@@ -272,7 +272,7 @@
   test-data: |
     Не требуются
   steps:
-    - Нажать «Sign Up» под формой
+    - Нажать "Sign Up" под формой
   expected-result: |
     Открывается страница регистрации
 
@@ -285,7 +285,7 @@
   test-data: |
     Не требуются
   steps:
-    - Нажать «Sign In» под формой
+    - Нажать "Sign In" под формой
   expected-result: |
     Открывается страница входа
 
@@ -314,7 +314,7 @@
   test-data: |
     Уровень = 2 звезды
   steps:
-    - Нажать «Create a game»
+    - Нажать "Create a game"
     - Выбрать уровень
     - Создать игру
   expected-result: |
@@ -329,7 +329,7 @@
   test-data: |
     Время = 10 минут
   steps:
-    - Нажать «Create a game»
+    - Нажать "Create a game"
     - Установить время
     - Создать игру
   expected-result: |
@@ -344,7 +344,7 @@
   test-data: |
     Название = rect_area
   steps:
-    - Нажать «Create a game»
+    - Нажать "Create a game"
     - Выбрать задачу по названию
     - Создать игру
   expected-result: |
@@ -359,7 +359,7 @@
   test-data: |
     Тег = math
   steps:
-    - Нажать «Create a game»
+    - Нажать "Create a game"
     - Выбрать тег
     - Создать игру
   expected-result: |
@@ -374,7 +374,7 @@
   test-data: |
     Задача не выбрана
   steps:
-    - Нажать «Create a game»
+    - Нажать "Create a game"
     - Не выбирать задачу
     - Создать игру
   expected-result: |
@@ -666,7 +666,7 @@
     Email существующей учетной записи, новый никнейм
   steps:
     - Заполнить форму
-    - Нажать «Sign Up»
+    - Нажать "Sign Up"
   expected-result: |
     Учетная запись не создана, показана ошибка email
 
@@ -680,7 +680,7 @@
     Занятый никнейм, новый email
   steps:
     - Заполнить форму
-    - Нажать «Sign Up»
+    - Нажать "Sign Up"
   expected-result: |
     Учетная запись не создана, показана ошибка никнейма
 
@@ -694,7 +694,7 @@
     Email = testmail.com
   steps:
     - Заполнить форму с некорректным email
-    - Нажать «Sign Up»
+    - Нажать "Sign Up"
   expected-result: |
     Учетная запись не создана, показана ошибка email
 
