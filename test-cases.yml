@@ -837,3 +837,26 @@
     - Проверить историю и профиль
   expected-result: |
     Результат и очки сохранены
+
+- summary: |
+      Успешное выполнение запросов без ошибок
+  requirement: |
+    Запросы к серверу выполняются без ошибок
+  prerequisites: |
+    Установлен Postman, импортирована коллекция запросов Codebattle
+  test-data: |
+    URL = https://codebattle.hexlet.io
+    Запросы:
+    GET /health
+    GET /api/v1/tasks
+    GET /api/v1/games/completed
+    GET /api/v1/game_activity
+    GET /api/v1/leaderboard/elo
+    GET /api/v1/leaderboard/season
+    GET /api/v1/tournaments
+  steps:
+    - Открыть коллекцию в Postman
+    - Отправить каждый запрос из тестовых данных
+    - Проверить код ответа и тело ответа
+  expected-result: |
+    Все запросы возвращают код 200 и ответ в формате JSON без ошибок
