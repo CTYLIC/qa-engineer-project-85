@@ -306,11 +306,11 @@
   prerequisites: |
     Пользователь авторизован, открыта главная страница
   test-data: |
-    Тип игры = With other users
+    Opponent = Random player
   steps:
-    - Нажать "Create a game"
-    - Выбрать тип игры "With other users"
-    - Нажать "Create Battle"
+    - Нажать "Create battle"
+    - В блоке Opponent выбрать "Random player"
+    - Нажать "Create battle"
   expected-result: |
     Создана игра, ожидающая соперника
 
@@ -321,11 +321,11 @@
   prerequisites: |
     Пользователь авторизован, открыта главная страница
   test-data: |
-    Тип игры = With a friend
+    Opponent = With a friend
   steps:
-    - Нажать "Create a game"
-    - Выбрать тип игры "With a friend"
-    - Нажать "Create Battle"
+    - Нажать "Create battle"
+    - В блоке Opponent выбрать "With a friend"
+    - Нажать "Create battle"
   expected-result: |
     Создана игра, доступная другу
 
@@ -336,7 +336,7 @@
   prerequisites: |
     Пользователь авторизован, открыта главная страница
   test-data: |
-    Два тестовых пользователя, тип игры = With a friend
+    Два тестовых пользователя, Opponent = With a friend
   steps:
     - Первым пользователем создать игру с другом
     - Скопировать ссылку
@@ -352,11 +352,11 @@
   prerequisites: |
     Пользователь авторизован, открыта главная страница
   test-data: |
-    Тип игры = With a bot
+    Opponent = Bot
   steps:
-    - Нажать "Create a game"
-    - Выбрать тип игры "With a bot"
-    - Нажать "Create Battle"
+    - Нажать "Create battle"
+    - В блоке Opponent выбрать "Bot"
+    - Нажать "Create battle"
   expected-result: |
     Открылась игра с ботом
 
@@ -367,11 +367,11 @@
   prerequisites: |
     Пользователь авторизован, открыта главная страница
   test-data: |
-    Уровень = 2 звезды
+    Level = Easy
   steps:
-    - Нажать "Create a game"
-    - Выбрать уровень
-    - Создать игру
+    - Нажать "Create battle"
+    - В блоке Level выбрать "Easy"
+    - Нажать "Create battle"
   expected-result: |
     Задача в игре соответствует выбранному уровню
 
@@ -382,13 +382,13 @@
   prerequisites: |
     Пользователь авторизован, открыта главная страница
   test-data: |
-    Время = 10 минут
+    Time control = значение, отличное от 3 min по умолчанию
   steps:
-    - Нажать "Create a game"
-    - Установить время
-    - Создать игру
+    - Нажать "Create battle"
+    - Передвинуть ползунок Time control и запомнить значение
+    - Нажать "Create battle"
   expected-result: |
-    В игре действует ограничение 10 минут
+    В игре действует выбранное ограничение времени
 
 - summary: |
     Успешный выбор задачи по названию
@@ -397,13 +397,13 @@
   prerequisites: |
     Пользователь авторизован, открыта главная страница
   test-data: |
-    Название = rect_area
+    Task = любая задача из выпадающего списка (записать название)
   steps:
-    - Нажать "Create a game"
-    - Выбрать задачу по названию
-    - Создать игру
+    - Нажать "Create battle"
+    - В поле Task выбрать задачу по названию
+    - Нажать "Create battle"
   expected-result: |
-    В игре задача rect_area
+    В игре выбранная задача
 
 - summary: |
     Успешный выбор задачи по тегу
@@ -412,11 +412,11 @@
   prerequisites: |
     Пользователь авторизован, открыта главная страница
   test-data: |
-    Тег = math
+    Tag = math
   steps:
-    - Нажать "Create a game"
-    - Выбрать тег
-    - Создать игру
+    - Нажать "Create battle"
+    - В блоке Task выбрать тег "math"
+    - Нажать "Create battle"
   expected-result: |
     В игре задача с выбранным тегом
 
@@ -427,11 +427,11 @@
   prerequisites: |
     Пользователь авторизован, открыта главная страница
   test-data: |
-    Задача не выбрана
+    Task = random task (значение по умолчанию)
   steps:
-    - Нажать "Create a game"
-    - Не выбирать задачу
-    - Создать игру
+    - Нажать "Create battle"
+    - Оставить в поле Task значение "random task"
+    - Нажать "Create battle"
   expected-result: |
     В игре есть автоматически подобранная задача
 
@@ -471,9 +471,9 @@
   requirement: |
     Решение проверяется тестами по кнопке проверки
   prerequisites: |
-    Открыта активная игра с задачей rect_area
+    Открыта активная игра с ботом
   test-data: |
-    Язык = NodeJS, код функции возвращает width * length
+    Язык = NodeJS, код = верное решение задачи, открытой в игре
   steps:
     - Выбрать язык NodeJS
     - Ввести решение в редактор
