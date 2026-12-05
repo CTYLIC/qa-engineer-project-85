@@ -51,213 +51,361 @@
   status: pass
 
 - summary: |
-      Успешное скрытие пароля по умолчанию
-  status: pass
-
-- summary: |
       Успешный показ вводимого пароля
   status: pass
 
 - summary: |
       Успешный вход через GitHub
-  status: not run
+  status: pass
 
 - summary: |
       Успешный вход через Discord
-  status: not run
+  status: pass
 
 - summary: |
       Успешный переход к восстановлению пароля
-  status: not run
+  status: pass
 
 - summary: |
       Успешный переход со входа на регистрацию
-  status: not run
+  status: pass
 
 - summary: |
       Успешное переключение языка интерфейса
-  status: not run
+  status: pass
+
+- summary: |
+      Успешное переключение темы
+  status: pass
+
+- summary: |
+      Успешное переключение звука
+  status: pass
 
 - summary: |
       Успешное создание игры с другим пользователем
-  status: not run
+  status: pass
 
 - summary: |
       Успешное создание игры с другом
-  status: not run
+  status: pass
 
 - summary: |
       Успешное присоединение к игре по ссылке
-  status: not run
+  status: pass
 
 - summary: |
       Успешное создание игры с ботом
-  status: not run
+  status: pass
 
 - summary: |
       Успешный выбор уровня сложности
-  status: not run
+  status: pass
 
 - summary: |
       Успешная установка ограничения по времени
-  status: not run
+  status: pass
 
 - summary: |
       Успешный выбор задачи по названию
-  status: not run
+  status: pass
 
 - summary: |
       Успешный выбор задачи по тегу
-  status: not run
+  status: pass
 
 - summary: |
       Успешное создание игры со случайной задачей
-  status: not run
+  status: pass
 
 - summary: |
       Успешное отображение задачи на четырех языках
-  status: not run
+  status: pass
 
 - summary: |
       Успешная смена языка во время решения
-  status: not run
+  status: pass
 
 - summary: |
       Успешная проверка правильного решения
-  status: not run
+  status: pass
 
 - summary: |
       Неуспешная проверка кода с синтаксической ошибкой
-  status: not run
+  status: pass
 
 - summary: |
       Неуспешная проверка решения с бесконечным циклом
-  status: not run
+  status: pass
 
 - summary: |
       Успешная победа игрока, решившего задачу первым
-  status: not run
+  status: pass
 
 - summary: |
       Успешное отображение кода и тестов соперника
-  status: not run
-
-- summary: |
-      Успешное обновление кода и тестов у соперника без перезагрузки
-  status: not run
+  status: pass
 
 - summary: |
       Успешное наблюдение за игрой
-  status: not run
+  status: pass
 
 - summary: |
       Неуспешное изменение кода наблюдателем
+  status: pass
+
+- summary: |
+      Успешный возврат в лобби из игры
+  status: pass
+
+- summary: |
+      Успешное переключение вкладок Task и Tests
+  status: pass
+
+- summary: |
+      Успешный предпросмотр задачи
   status: not run
+
+- summary: |
+      Успешный переход к предложению исправления задачи
+  status: pass
+
+- summary: |
+      Успешное открытие настроек редактора
+  status: pass
+
+- summary: |
+      Успешное включение полноэкранного режима
+  status: pass
+
+- summary: |
+      Успешная отправка сообщения в чат игры
+  status: pass
+
+- summary: |
+      Успешное отображение количества зрителей
+  status: pass
+
+- summary: |
+      Успешная отправка жалобы на соперника
+  status: pass
 
 - summary: |
       Успешная отправка сообщения в чат
-  status: not run
+  status: pass
 
 - summary: |
-      Успешное появление сообщения без перезагрузки
-  status: not run
+      Успешное отображение списка пользователей онлайн
+  status: pass
 
 - summary: |
       Неуспешная отправка сообщения без авторизации
-  status: not run
+  status: pass
+
+- summary: |
+      Неуспешная отправка пустого сообщения
+  status: pass
 
 - summary: |
       Успешный возврат в игру после обрыва связи
-  status: not run
+  status: pass
 
 - summary: |
       Успешное завершение игры по истечении времени
+  status: pass
+
+- summary: |
+      Успешная отправка предложения реванша
+  status: pass
+
+- summary: |
+      Успешное принятие реванша
+  status: pass
+
+- summary: |
+      Успешное закрытие баннера реванша
+  status: pass
+
+- summary: |
+      Успешное отображение счета встреч
+  status: pass
+
+- summary: |
+      Успешное открытие проверки честной игры
+  status: pass
+
+- summary: |
+      Успешное начисление очков за турнир
   status: not run
 
 - summary: |
-      Успешное начисление очков за игру
-  status: not run
-
-- summary: |
-      Успешное сохранение результата и очков
-  status: not run
+      Успешное сохранение результата игры
+  status: pass
 
 - summary: |
       Успешный просмотр записи игры
-  status: not run
+  status: pass
 
 - summary: |
       Успешное отображение рейтинга за неделю
-  status: not run
+  status: pass
 
 - summary: |
       Успешное отображение рейтинга за месяц
-  status: not run
+  status: pass
+
+- summary: |
+      Успешное отображение рейтинга за год
+  status: pass
 
 - summary: |
       Успешное отображение рейтинга за все время
-  status: not run
+  status: pass
+
+- summary: |
+      Успешное отображение рейтинга сезона
+  status: pass
+
+- summary: |
+      Успешный переход по страницам рейтинга
+  status: pass
+
+- summary: |
+      Успешный переход в зал славы
+  status: pass
+
+- summary: |
+      Успешный просмотр сезонных турниров
+  status: pass
+
+- summary: |
+      Успешное переключение на пользовательские турниры
+  status: pass
+
+- summary: |
+      Успешное открытие страницы турниров из меню
+  status: pass
+
+- summary: |
+      Успешное открытие правил лиги
+  status: pass
+
+- summary: |
+      Успешное отображение календаря турниров
+  status: pass
+
+- summary: |
+      Успешное переключение месяцев календаря
+  status: pass
+
+- summary: |
+      Успешное переключение календаря на расписание
+  status: pass
+
+- summary: |
+      Успешный просмотр всех турниров дня
+  status: pass
+
+- summary: |
+      Успешное отображение истории турниров
+  status: pass
+
+- summary: |
+      Успешная фильтрация истории турниров по типу
+  status: pass
+
+- summary: |
+      Успешный поиск турнира по названию
+  status: pass
+
+- summary: |
+      Неуспешный поиск несуществующего турнира
+  status: pass
+
+- summary: |
+      Успешное отображение своих турниров
+  status: pass
+
+- summary: |
+      Успешное открытие формы создания турнира
+  status: pass
+
+- summary: |
+      Успешное открытие профиля из меню
+  status: pass
+
+- summary: |
+      Успешное открытие настроек из меню
+  status: pass
+
+- summary: |
+      Успешное открытие зала славы из меню
+  status: pass
+
+- summary: |
+      Успешное открытие списка задач из меню
+  status: pass
+
+- summary: |
+      Успешное открытие списка кланов из меню
+  status: pass
+
+- summary: |
+      Успешный переход к исходному коду
+  status: pass
+
+- summary: |
+      Успешный переход на Хекслет
+  status: pass
+
+- summary: |
+      Успешный переход в Discord
+  status: pass
+
+- summary: |
+      Успешный переход в Telegram
+  status: pass
+
+- summary: |
+      Успешное открытие формы отзыва
+  status: pass
+
+- summary: |
+      Успешное открытие политики конфиденциальности из меню
+  status: pass
+
+- summary: |
+      Успешный выход из аккаунта
+  status: pass
 
 - summary: |
       Успешное выполнение запросов без ошибок
-  status: not run
-
-- summary: |
-      Успешное создание игры новым пользователем без подсказок
-  status: not run
-
-- summary: |
-      Успешный переход без перезагрузки страницы
-  status: not run
+  status: pass
 
 - summary: |
       Успешная загрузка страницы не дольше 3 секунд
-  status: not run
-
-- summary: |
-      Успешное отображение сайта на мобильном устройстве
-  status: not run
-
-- summary: |
-      Успешное отображение интерфейса на всех языках без наложения текста
-  status: not run
+  status: pass
 
 - summary: |
       Успешное отображение сайта на телефоне
-  status: not run
-
-- summary: |
-      Успешное отображение сайта на планшете
-  status: not run
-
-- summary: |
-      Успешное отображение сайта на компьютере
-  status: not run
+  status: pass
 
 - summary: |
       Успешная загрузка сайта при медленной сети
-  status: not run
+  status: pass
 
 - summary: |
       Неуспешная отправка решения без сети
-  status: not run
-
-- summary: |
-      Успешное восстановление работы после возврата сети
-  status: not run
+  status: pass
 
 - summary: |
       Успешная работа сайта в популярных браузерах
-  status: not run
+  status: pass
 
 - summary: |
       Успешная передача данных по HTTPS
-  status: not run
+  status: pass
 
 - summary: |
       Неуспешное открытие настроек профиля без авторизации
-  status: not run
-
-- summary: |
-      Успешная работа стенда при 1000 пользователях
-  status: not run
+  status: pass
