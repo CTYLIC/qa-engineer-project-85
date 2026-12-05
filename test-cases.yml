@@ -355,6 +355,7 @@
   steps:
     - Нажать "Create battle"
     - В блоке Opponent выбрать "With a friend"
+    - В блоке Choose opponent выбрать любого оппонента
     - Нажать "Create battle"
   expected-result: |
     Создана игра, доступная другу
